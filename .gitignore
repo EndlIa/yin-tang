@@ -1,0 +1,13 @@
+﻿# Gradle/Unity build outputs and local machine files
+/build/
+/launcher/build/
+/unityLibrary/build/
+/.gradle/
+/.cxx/
+/unityLibrary/.cxx/
+/launcher/.cxx/
+/unityLibrary/symbols/
+local.properties
+*_BurstDebugInformation_DoNotShip/
+*.apk
+*.aab
